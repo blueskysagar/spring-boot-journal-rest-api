@@ -1,0 +1,13 @@
+package net.engineering.journalApp2;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class JournalApp2ApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
